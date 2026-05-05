@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Crypto Tokenomics</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- Ethers.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>🚀 Advanced Tokenomics</h1>
+  <p class="subtitle">Investor-Focused Smart Contract System</p>
+
+  <!-- WALLET -->
+  <div class="wallet">
+    <button onclick="connectWallet()">Connect Wallet</button>
+    <p id="walletAddress">Not Connected</p>
+    <p id="balance"></p>
+    <p id="network"></p>
+  </div>
+
+  <!-- TOKENOMICS -->
+  <div class="cards">
+    <div class="card">
+      <h2>Tax</h2>
+      <div id="tax">10%</div>
+    </div>
+
+    <div class="card">
+      <h2>Redistribution</h2>
+      <div id="redis">5%</div>
+    </div>
+  </div>
+
+  <!-- CALCULATOR -->
+  <div class="calculator">
+    <h2>Investor Calculator</h2>
+    <input type="number" id="investment" placeholder="Enter amount">
+    <button onclick="calculateReturns()">Calculate</button>
+    <div id="result"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
